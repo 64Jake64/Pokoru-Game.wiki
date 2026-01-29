@@ -1,0 +1,3 @@
+# Currently in Pokoru you cannot play multiplayer...
+
+But multiplayer is planned in he future!
